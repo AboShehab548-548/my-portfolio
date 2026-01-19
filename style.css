@@ -1,0 +1,362 @@
+   
+/* access control */
+ /* outer blue frame feel */
+  #access1lab-wrapper .accordion-button { background: #e6f2ff; border-color: #8fbff7; }
+  #access1lab-wrapper .accordion-body.access1lab-outer { border-left: 2px solid #8fbff7; padding: 1rem; }
+
+  /* inner project accordion style */
+  #access1lab-accordion .access1lab-project .accordion-button {
+    background: #fff7ea; /* warm tint to distinguish Access lab */
+    border: 1px solid #e6d3a8;
+    color: #4a3b1a;
+  }
+  #access1lab-accordion .access1lab-project .accordion-button.collapsed { box-shadow: none; }
+  #access1lab-accordion .access1lab-project .accordion-body { background: transparent; }
+
+  /* screenshots */
+  #access1lab-wrapper .access1lab-project-screenshot { max-height: 200px; object-fit: cover; width: 100%; }
+  #access1lab-wrapper .access1lab-preview-link { font-size: 1.6rem; }
+
+  /* details text */
+  #access1lab-wrapper .access1lab-project-details { font-size: .95rem; line-height: 1.45; }
+  #access1lab-wrapper .card-subtitle { font-weight: 600; }
+   /* DOM-based */
+
+  #dom1lab-wrapper .accordion-button { background: #e6f2ff; border-color: #8fbff7; }
+  #dom1lab-wrapper .accordion-body.dom1lab-outer { border-left: 2px solid #8fbff7; padding: 1rem; }
+
+  /* inner project accordion green style */
+  #dom1lab-accordion .dom1lab-project .accordion-button {
+    background: #f9f7e9; /* slightly different tint to distinguish DOM lab */
+    border: 1px solid #d9d6a8;
+    color: #2b2a18;
+  }
+  #dom1lab-accordion .dom1lab-project .accordion-button.collapsed { box-shadow: none; }
+  #dom1lab-accordion .dom1lab-project .accordion-body { background: transparent; }
+
+  /* screenshots */
+  #dom1lab-wrapper .dom1lab-project-screenshot { max-height: 200px; object-fit: cover; width: 100%; }
+  #dom1lab-wrapper .dom1lab-preview-link { font-size: 1.6rem; }
+
+  /* details text */
+  #dom1lab-wrapper .dom1lab-project-details { font-size: .95rem; line-height: 1.45; }
+  #dom1lab-wrapper .card-subtitle { font-weight: 600; }
+   
+   /* clickjacking */
+   /* outer blue frame feel */
+  #clickjack1lab-wrapper .accordion-button { background: #e6f2ff; border-color: #8fbff7; }
+  #clickjack1lab-wrapper .accordion-body.clickjack1lab-outer { border-left: 2px solid #8fbff7; padding: 1rem; }
+
+  /* inner project accordion green style */
+  #clickjack1lab-accordion .clickjack1lab-project .accordion-button {
+    background: #eaf8ea;
+    border: 1px solid #8fcf8f;
+    color: #1b3f1b;
+  }
+  #clickjack1lab-accordion .clickjack1lab-project .accordion-button.collapsed { box-shadow: none; }
+  #clickjack1lab-accordion .clickjack1lab-project .accordion-body { background: transparent; }
+
+  /* screenshots */
+  #clickjack1lab-wrapper .clickjack1lab-project-screenshot { max-height: 200px; object-fit: cover; width: 100%; }
+  #clickjack1lab-wrapper .clickjack1lab-preview-link { font-size: 1.6rem; }
+
+  /* details text */
+  #clickjack1lab-wrapper .clickjack1lab-project-details { font-size: .95rem; line-height: 1.45; }
+  #clickjack1lab-wrapper .card-subtitle { font-weight: 600; }
+  
+  /* for csrf */
+  /* outer blue frame feel (similar to screenshot) */
+  #csrf1lab-wrapper .accordion-button { background: #e6f2ff; border-color: #8fbff7; }
+  #csrf1lab-wrapper .accordion-body.csrf1lab-outer { border-left: 2px solid #8fbff7; padding: 1rem; }
+
+  /* inner project accordion green style */
+  #csrf1lab-accordion .csrf1lab-project .accordion-button { 
+    background: #eaf8ea;            /* light green */
+    border: 1px solid #8fcf8f;      /* green border */
+    color: #1b3f1b;
+  }
+  #csrf1lab-accordion .csrf1lab-project .accordion-button.collapsed { box-shadow: none; }
+  #csrf1lab-accordion .csrf1lab-project .accordion-body { background: transparent; }
+
+  /* screenshots */
+  #csrf1lab-wrapper .csrf1lab-project-screenshot { max-height: 200px; object-fit: cover; width: 100%; }
+  #csrf1lab-wrapper .csrf1lab-preview-link { font-size: 1.6rem; }
+
+  /* details text */
+  #csrf1lab-wrapper .csrf1lab-project-details { font-size: .95rem; line-height: 1.45; }
+  #csrf1lab-wrapper .card-subtitle { font-weight: 600; }
+  /* // for sql injection  */
+ /* outer blue frame feel (similar to screenshot) */
+  #sql1lab-wrapper .accordion-button { background: #e6f2ff; border-color: #8fbff7; }
+  #sql1lab-wrapper .accordion-body.sql1lab-outer { border-left: 2px solid #8fbff7; padding: 1rem; }
+
+  /* inner project accordion green style */
+  #sql1lab-accordion .sql1lab-project .accordion-button { 
+    background: #eaf8ea;            /* light green */
+    border: 1px solid #8fcf8f;      /* green border */
+    color: #1b3f1b;
+  }
+  #sql1lab-accordion .sql1lab-project .accordion-button.collapsed { box-shadow: none; }
+  #sql1lab-accordion .sql1lab-project .accordion-body { background: transparent; }
+
+  /* screenshots */
+  #sql1lab-wrapper .sql1lab-project-screenshot { max-height: 200px; object-fit: cover; width: 100%; }
+  #sql1lab-wrapper .sql1lab-preview-link { font-size: 1.6rem; }
+
+  /* details text */
+  #sql1lab-wrapper .sql1lab-project-details { font-size: .95rem; line-height: 1.45; }
+  #sql1lab-wrapper .card-subtitle { font-weight: 600; }
+  
+/* تخصيص التبويبات لتكون في المنتصف */
+.nav-pills {
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    background-color: #f8f9fa;
+}
+
+.nav-pills .nav-link {
+    color: #007bff;
+    margin: 0 5px;
+    transition: all 0.3s ease;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+}
+
+/* تنسيق محتوى التبويبات */
+.tab-content {
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    background-color: #ffffff;
+}
+
+/* تنسيق الأكورديون (اللابات) */
+.accordion-item {
+    margin-bottom: 10px;
+    border: 1px solid #007bff;
+    border-radius: 0.5rem;
+}
+
+.accordion-button {
+    background-color: #e9f5ff;
+    color: #007bff;
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    color: #0056b3;
+    background-color: #cce5ff;
+    box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .125);
+}
+
+/* تنسيق عناصر المشاريع (أكورديون المشاريع) */
+.project-item {
+    border: 1px solid #28a745 !important;
+    margin-bottom: 8px;
+    border-radius: 0.5rem;
+}
+
+.project-item .accordion-button {
+    background-color: #e8f5e9;
+    color: #1b5e20;
+    font-weight: 500;
+    padding: 0.75rem 1rem;
+}
+
+.project-item .accordion-button:not(.collapsed) {
+    background-color: #c8e6c9;
+    color: #1b5e20;
+    box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .125);
+}
+
+.project-item .accordion-button:hover {
+    background-color: #d4edda;
+}
+
+/* تنسيق الأزرار المخصصة */
+.add-task-btn,
+.add-project-btn {
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.add-project-btn:hover {
+    background-color: #0056b3;
+    color: white;
+}
+
+/* تنسيق صور المشاريع */
+.project-screenshot {
+    border: 1px solid #dee2e6;
+    padding: 0.25rem;
+    background-color: #f8f9fa;
+    max-height: 250px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.project-screenshot:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* تنسيق تفاصيل المشروع */
+.project-details {
+    line-height: 1.8;
+}
+
+.project-details p {
+    margin-bottom: 0.75rem;
+    font-size: 0.95rem;
+    text-align: justify;
+}
+
+.project-details strong {
+    color: #0056b3;
+}
+
+.project-details code {
+    background-color: #f4f4f4;
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.25rem;
+    color: #d63384;
+    font-family: 'Courier New', monospace;
+}
+
+/* تنسيق حاوية المشاريع */
+.projects-container {
+    margin-bottom: 1rem;
+}
+
+/* تعديل اتجاه النص ليتناسب مع اللغة العربية */
+body {
+    direction: ltr;
+    text-align: left;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+}
+
+.accordion-button {
+    text-align: right;
+}
+
+/* تنسيق إضافي للعناوين */
+h1 {
+    color: #0056b3;
+    font-weight: 700;
+}
+
+h6 {
+    color: #495057;
+    font-weight: 600;
+}
+
+/* تنسيق الشارات (Badges) */
+.badge {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* تنسيق الصفوف والأعمدة */
+.row {
+    margin-bottom: 1rem;
+}
+
+.col-md-4,
+.col-md-8 {
+    padding: 0.5rem;
+}
+
+/* تحسين المسافات */
+.accordion-body {
+    padding: 1.5rem;
+}
+
+/* تنسيق النصوص المساعدة */
+.text-muted {
+    color: #6c757d !important;
+}
+
+/* تنسيق الفاصل */
+hr {
+    border-top: 1px solid #dee2e6;
+    margin: 1rem 0;
+}
+
+
+
+
+
+
+/* ================================
+   Custom Cybersecurity Tabs Style
+   By: ChatGPT ✨
+================================ */
+
+/* Container Styling */
+.nav-tabs {
+    border-bottom: none;
+    margin-bottom: 25px;
+}
+
+/* Tabs General Style */
+.nav-tabs .nav-link {
+    font-weight: 600;
+    font-size: 16px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    color: #0056b3;
+    border: 2px solid transparent;
+    transition: all 0.25s ease-in-out;
+}
+
+/* Hover Effect */
+.nav-tabs .nav-link:hover {
+    background-color: #eaf3ff;
+    border-color: #bcd8ff;
+    color: #004099;
+}
+
+/* Active Tab */
+.nav-tabs .nav-link.active {
+    background: linear-gradient(135deg, #007bff 0%, #0056d6 100%);
+    border-color: #007bff;
+    color: white !important;
+    box-shadow: 0px 4px 12px rgba(0, 98, 255, 0.3);
+    transform: translateY(-3px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .nav-tabs .nav-link {
+        margin-bottom: 10px;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Content Card */
+.tab-content .card {
+    border-radius: 16px;
+    border: 1px solid #d8e4ff;
+    background: #f8faff;
+    box-shadow: 0px 6px 20px rgba(0, 64, 128, 0.06);
+}
+
+/* Card Title */
+.tab-content h4 {
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #003f81;
+}
+
+/* List Styling */
+.tab-content ul li {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
